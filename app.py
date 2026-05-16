@@ -5,7 +5,9 @@ from typing import List
 from vector_db import search
 
 app = FastAPI()
-
+@app.get("/")
+def home():
+    return {"message": "SHL AI Assignment API is running"}
 
 # -----------------------------
 # Request Models
