@@ -1,0 +1,22 @@
+[
+  {
+    "name":"Java 8 (New)",
+    "url":"https://www.shl.com/solutions/products/product-catalog/view/java-8-new/",
+    "test_type":"Knowledge",
+    "description":"Assessment for Java programming skills"
+  },
+
+  {
+    "name":"OPQ32r",
+    "url":"https://www.shl.com/solutions/products/product-catalog/view/opq32/",
+    "test_type":"Personality",
+    "description":"Measures workplace personality and behavioral style"
+  },
+
+  {
+    "name":"General Ability Test",
+    "url":"https://www.shl.com/solutions/products/product-catalog/",
+    "test_type":"Cognitive",
+    "description":"Measures logical reasoning and problem solving"
+  }
+]
